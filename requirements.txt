@@ -1,0 +1,4 @@
+# Runtime requirements for standalone laptop use.
+# On Jetson / ROS systems with preinstalled OpenCV (>=4.5.4), only numpy is needed.
+numpy>=1.21.0
+opencv-contrib-python>=4.8.0

@@ -1,0 +1,26 @@
+# Python / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Models and local data (keep folder placeholders via .gitkeep)
+models/*.onnx
+models/*.tmp
+data/faces_db.npz
+data/known/*
+!data/known/.gitkeep
+data/recs/*
+!data/recs/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
